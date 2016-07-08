@@ -10,3 +10,27 @@ Arguments are specified with a whitespace (single) separated list of arguments.
 Functions in elm only run with the amount of arguments assigned no more no less.
 
 If you want to run the returned value of another function inside a function use parenthesis (or the pipe operator see below). `(...)` parenthesis forces elm to evaluate the function.
+
+### Defining functions:
+#### In Elm
+``` Elm
+
+--Name Arguments = return value  
+foo a b c =
+  a + b + c
+```
+#### Is the same as this in JavaScript  
+  ``` JavaScript
+  function foo (a,b,c) {
+    return a + b + c;
+  }
+  ```
+### Calling functions:
+#### In Elm
+``` Elm
+foo 2 4 8 -- returns 14
+```
+#### Is the same as this in JavaScript  
+``` JavaScript
+    foo(2,4,8); // returns 14
+```
