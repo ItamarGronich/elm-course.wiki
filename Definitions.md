@@ -1,0 +1,2 @@
+## Definitions
+In Elm Definitions like var/let are done so: `foo = "123"`. just like function definition. in fact you can think of it like a function that always returns the same value.
